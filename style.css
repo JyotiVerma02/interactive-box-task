@@ -1,0 +1,134 @@
+body {
+  font-family: 'Arial', sans-serif;
+  background: #f9f9f9;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+}
+
+.container {
+  background: #fff;
+  padding: 30px;
+
+  box-shadow: 0 8px 25px rgba(0,0,0,0.1);
+  width: 100%;
+  max-width: 400px;
+}
+
+h2 {
+  text-align: center;
+  color: #ff4d6d;
+  margin-bottom: 25px;
+  font-size: 20px;
+}
+
+.card {
+  border: 1px solid #e5e5e5;
+  border-radius: 15px;
+  padding: 15px;
+  margin-bottom: 15px;
+  cursor: pointer;
+  transition: border 0.3s;
+  display: block;
+}
+
+.card:hover {
+  border: 1px solid #ff4d6d;
+}
+
+.card input[type="radio"] {
+  display: none;
+}
+
+.card-content {
+  display: flex;
+  flex-direction: column;
+}
+
+.card-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 8px;
+}
+
+.old-price {
+  text-decoration: line-through;
+  color: #999;
+  font-size: 14px;
+}
+
+.discount {
+  background: #ff4d6d;
+  color: #fff;
+  font-size: 12px;
+  padding: 2px 6px;
+  border-radius: 5px;
+}
+
+.badge {
+  background: #ff4d6d;
+  color: white;
+  font-size: 10px;
+  padding: 2px 5px;
+  border-radius: 5px;
+  margin-left: 5px;
+}
+
+.card-subtitle {
+  color: #777;
+  font-size: 14px;
+}
+
+.popular {
+  border: 2px solid #ff4d6d;
+}
+
+.dropdowns {
+  display: flex;
+  gap: 10px;
+  margin-top: 10px;
+}
+
+.dropdowns div {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+}
+
+.dropdowns label {
+  font-size: 12px;
+  color: #555;
+  margin-bottom: 4px;
+}
+
+.dropdowns select {
+  padding: 5px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+}
+
+.total {
+  display: flex;
+  justify-content: space-between;
+  font-weight: bold;
+  margin: 20px 0;
+  font-size: 16px;
+}
+
+.submit-btn {
+  width: 100%;
+  padding: 12px;
+  background: #ff4d6d;
+  color: white;
+  font-weight: bold;
+  border: none;
+  border-radius: 15px;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+
+.submit-btn:hover {
+  background: #e04361;
+}

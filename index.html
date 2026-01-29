@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Salary Expectation</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <h2>YAY! Choose Your Expected Salary</h2>
+
+   
+    <label class="card">
+      <input type="radio" name="salary" value="50000">
+      <div class="card-content">
+        <div class="card-header">
+          <span>₹50,000</span>
+          <span class="old-price">₹55,000</span>
+          <span class="discount">10% Off</span>
+        </div>
+        <div class="card-subtitle">Entry Level</div>
+      </div>
+    </label>
+
+   
+    <label class="card popular">
+      <input type="radio" name="salary" value="70000">
+      <div class="card-content">
+        <div class="card-header">
+          <span>₹70,000</span>
+          <span class="old-price">₹80,000</span>
+          <span class="discount">20% Off</span>
+          <span class="badge">MOST POPULAR</span>
+        </div>
+        <div class="card-subtitle">Mid Level</div>
+        <div class="dropdowns">
+          <div>
+            <label>Experience</label>
+            <select>
+              <option>1 Year</option>
+              <option>2 Years</option>
+              <option>3 Years</option>
+            </select>
+          </div>
+          <div>
+            <label>Location</label>
+            <select>
+              <option>City A</option>
+              <option>City B</option>
+              <option>City C</option>
+            </select>
+          </div>
+        </div>
+      </div>
+    </label>
+
+   
+    <label class="card">
+      <input type="radio" name="salary" value="90000">
+      <div class="card-content">
+        <div class="card-header">
+          <span>₹90,000</span>
+          <span class="old-price">₹95,000</span>
+          <span class="discount">30% Off</span>
+        </div>
+        <div class="card-subtitle">Senior Level</div>
+      </div>
+    </label>
+
+ 
+    <div class="total">
+      <span>Total Expected Salary:</span>
+      <span id="totalSalary">₹0</span>
+    </div>
+
+    <button class="submit-btn">Submit</button>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
